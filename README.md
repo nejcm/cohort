@@ -34,6 +34,18 @@ Give a persona a goal. An agent drives a real Chromium browser from screenshots,
 
 **Not** an accessibility audit, a substitute for user research, a load tester, or a CAPTCHA or payment bot. Synthetic behaviour is not validated against real people.
 
+## Screenshots
+
+Seeded with a local fixture app and a scripted model.
+
+| Runs dashboard | Runs list |
+| --- | --- |
+| ![Runs dashboard](assets/runs-dashboard.png) | ![Runs list](assets/runs-list.png) |
+| **Personas** | **Batch report** |
+| ![Persona detail](assets/persona-detail.png) | ![Batch report](assets/batch-report.png) |
+
+![Run detail with step trace](assets/run-detail-trace.png)
+
 ## Quick start
 
 Requires Node.js 24.2.0 or later and npm.
